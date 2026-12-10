@@ -1,5 +1,5 @@
 import glob,bisect
-f=glob.glob('/input/*')[0]
+f,=glob.glob('/input/*')
 a=[*map(int,open(f).read().split())]
 i=1;s=''
 for _ in[0]*a[0]:
